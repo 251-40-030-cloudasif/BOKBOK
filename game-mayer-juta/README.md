@@ -58,3 +58,15 @@ Sound requires user interaction to start due to browser autoplay policies. High 
 - Jumping uses vertical velocity and gravity with an approximately 230px maximum lift, and obstacle collision checks respond to vertical position, avoiding the old reversed three-lane illusion.
 - Canvas backing pixels scale for high-DPI displays. Browser support for AVIF and Bengali text-to-speech may vary.
 - Decorative side-view street scenery includes shops with Bangla signs, cables, rickshaw traffic, road markings, and parallax buildings.
+
+
+## Version 4 — family chase polish (December 2026)
+
+- Added a **new illustrated character atlas** inspired by the user-provided photographs: the boy in a dark hoodie, mother in a bright pink traditional outfit holding a sandal.
+- Separated character positions and sizes. **Only the boy reacts to player controls**; the mother remains an autonomous background pursuer positioned behind him.
+- Added a custom illustrated **Game Over** scene with animated sandal icon and funny non-graphic comic treatment.
+- At Game Over, plays a short synthetic effect and attempts to speak **“উমা! উমা! বাঁচাও!”** using the browser's Bengali text-to-speech. Voice pronunciation and availability vary by browser and device; audio obeys the mute toggle.
+- Both character and comic assets are shipped as transparent or illustration AVIF content encoded in `assets/*.b64`; an older sprite remains as fallback.
+- Verified source syntax, artwork SHA-256 checksums, and simulated gameplay/popup/replay interactions.
+
+**Note:** These are stylized, photo-inspired illustrations, not photo-real 3D skeletal models or frame-by-frame motion capture. The new sprite images use compressed AVIF for fast web loading.
