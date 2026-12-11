@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Ahmad Udoy — Case Studies &amp; Kit | Film By Asif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">FILM BY <span>ASIF</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navMenu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Photography</a>
+        <a href="videography.html">Videography</a>
+        <a href="project-details.html" class="active">Case Studies</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <canvas id="bg3d"></canvas>
+    <div class="cinema-vignette" aria-hidden="true"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <span class="badge">Asif Ahmad Udoy &bull; Production Breakdown</span>
+      <h1>Behind the Lens &amp; <span class="highlight">Kit</span></h1>
+      <p>Lighting setups, documentary framing choices, and DaVinci Resolve color grading pipelines.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container case-stack">
+      <article class="case-row">
+        <img src="images/photo-fire-artist.jpg" alt="Fire performance night frame" class="case-img" />
+        <div class="case-body">
+          <span class="eyebrow">NIGHT ACTION</span>
+          <h2>High-Contrast Flame Capture</h2>
+          <p>Exposed specifically for the highlights of the fire plume so surrounding shadows fall into pure obsidian black without blowing out skin tones.</p>
+          <div class="tech-list"><span class="tech-pill">1/1000s Shutter</span><span class="tech-pill">Spot Metering</span><span class="tech-pill">Warm Grade</span></div>
+        </div>
+      </article>
+      <article class="case-row">
+        <img src="images/photo-courtyard-rays.jpg" alt="Sunbeam courtyard documentary frame" class="case-img" />
+        <div class="case-body">
+          <span class="eyebrow">NATURAL LIGHT</span>
+          <h2>Morning Rays &amp; Heritage Texture</h2>
+          <p>Low-angle wide frame waiting for airborne dust particles to catch directional morning sunlight across historical walls.</p>
+          <div class="tech-list"><span class="tech-pill">24mm Wide</span><span class="tech-pill">Low Angle</span><span class="tech-pill">Documentary</span></div>
+        </div>
+      </article>
+      <article class="case-row">
+        <img src="images/hero-camera.jpg" alt="Cinema rig studio kit" class="case-img" />
+        <div class="case-body">
+          <span class="eyebrow">VIDEOGRAPHY KIT</span>
+          <h2>Cinema Rig &amp; Three.js Web Stack</h2>
+          <p>Combining physical cinema optics with interactive Three.js lens &amp; aperture motion graphics for modern portfolio storytelling.</p>
+          <div class="tech-list"><span class="tech-pill">4K Cinema Rig</span><span class="tech-pill">Three.js WebGL</span><span class="tech-pill">DaVinci Resolve</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><p>&copy; <span id="year"></span> Asif Ahmad Udoy (Film By Asif) &bull; Case Studies</p></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
