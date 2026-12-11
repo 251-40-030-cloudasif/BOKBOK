@@ -1,6 +1,7 @@
 
 /* FILM BY ASIF — Original photo assets and cinematic gallery (2026) */
 (() => {
+  window.FILM_GALLERY_V2=true;
   const photoRecords = [
     ["f01","The Golden Hour","model","A cinematic portrait in the forest, where the last rays of sunlight meet quiet reflection."],
     ["f02","A Journey Home","street","A cyclist moves through warm evening light and the everyday rhythm of life."],
