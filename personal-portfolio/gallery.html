@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Ahmad Udoy — Photography Gallery | Film By Asif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">FILM BY <span>ASIF</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navMenu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html" class="active">Photography</a>
+        <a href="videography.html">Videography</a>
+        <a href="project-details.html">Case Studies</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <canvas id="bg3d"></canvas>
+    <div class="cinema-vignette" aria-hidden="true"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <span class="badge">Asif Ahmad Udoy &bull; 11 Photographs</span>
+      <h1>Documentary &amp; Street <span class="highlight">Photography</span></h1>
+      <p>Real stories captured across Bangladesh by Asif Ahmad Udoy. Filter by theme or click any frame for full view.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-gal="all">All Frames (11)</button>
+        <button class="filter-btn" data-gal="street">Street &amp; Culture</button>
+        <button class="filter-btn" data-gal="faith">Architecture &amp; Faith</button>
+        <button class="filter-btn" data-gal="moments">Human Moments</button>
+      </div>
+      <div class="gallery-masonry" id="photoGalleryGrid"></div>
+    </div>
+  </section>
+
+  <div id="photoModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="closePhotoModal" class="modal-close" aria-label="Close">&times;</button>
+      <img id="modalImg" src="" alt="" class="modal-img" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalSpecs" class="modal-specs"></p>
+      <p id="modalNote"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container"><p>&copy; <span id="year"></span> Asif Ahmad Udoy (Film By Asif) &bull; Photography Gallery</p></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
