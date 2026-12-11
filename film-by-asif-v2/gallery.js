@@ -178,7 +178,7 @@
   const filmPosterIds=["f13","f02","f07","f12","f05","f17"];
   function setupVideos(){
     for(const [selector,limit] of [["featuredFilms",3],["allFilms",6]]){
-      const root=document.getElementById(selector);if(!root)return;
+      const root=document.getElementById(selector);if(!root)continue;
       root.replaceChildren();
       DATA.videos.slice(0,limit).forEach((v,i)=>{
         const poster=records.find(x=>x.id===filmPosterIds[i]);
