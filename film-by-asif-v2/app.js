@@ -85,6 +85,6 @@ if(el){const r=el.getBoundingClientRect();el.style.setProperty("--mouse-x",(e.cl
 document.addEventListener("pointerleave",()=>{tx=-400;ty=-400});
 }
 
-document.addEventListener("DOMContentLoaded",()=>{const y=$("#year");if(y)y.textContent=new Date().getFullYear();renderFeatured();renderCategories();renderVideos();initFilters();initNavigation();initHeroMotion();initReveal();initDroneGallery();initCursorLighting();const photo=$("#portraitPhoto");if(photo){const fail=()=>{photo.hidden=true};photo.addEventListener("error",fail);if(photo.complete&&!photo.naturalWidth)fail()}});
+document.addEventListener("DOMContentLoaded",()=>{const y=$("#year");if(y)y.textContent=new Date().getFullYear();if(!window.FILM_GALLERY_V2){renderFeatured();renderCategories();renderVideos();initFilters();initDroneGallery();}initNavigation();initHeroMotion();initReveal();initCursorLighting();const photo=$("#portraitPhoto");if(photo){const fail=()=>{photo.hidden=true};photo.addEventListener("error",fail);if(photo.complete&&!photo.naturalWidth)fail()}});
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hideDronePhoto()});
