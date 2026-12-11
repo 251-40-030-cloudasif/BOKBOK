@@ -12,12 +12,12 @@ An **unofficial, independent student-designed frontend concept** for the Departm
 - Student resource hub: direct link to official DIU Student Portal (no user data or login collected), Fall 2026 class routine and course offer, DIU BLC, department notices.
 - Five **historical Fall 2026 notices** with filters and original university links.
 - Curated **archive** of actual MCT achievements/events; no future events fabricated.
-- Actual university photos from DIU webbackend/department event pages.
+- Actual university photos from DIU webbackend gallery. Two archived event stories use clearly labeled illustrative MCT lab photos, not event photographs.
 - Fully responsive and accessible navigation with lightweight reveal animations.
 - Source attribution and prominent *unofficial student concept* disclosure.
 
 ## Live sites
-- Vercel: https://diu-mct-creative.vercel.app
+- Vercel: https://diu-mct-creative-asif-35a7.vercel.app
 - GitHub Pages (within the BOKBOK repository): https://251-40-030-cloudasif.github.io/BOKBOK/mct-department/
 
 ## Official sources
