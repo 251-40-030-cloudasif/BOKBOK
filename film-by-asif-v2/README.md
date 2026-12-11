@@ -23,3 +23,11 @@ Media fallbacks are clearly marked until the owner supplies image assets. No arb
 
 Vercel production: https://film-by-asif-portfolio.vercel.app
 GitHub Pages: https://251-40-030-cloudasif.github.io/BOKBOK/film-by-asif-v2/
+
+## Aerial gallery and motion update (11 December 2026)
+
+- 17 user-supplied drone WebP photographs catalogued under `assets/drone/` with thematic grouping: Coastline, Landscape, Human Stories, Rural Life, and Portrait.
+- 17-item interactive gallery implemented in `drone.html` and `app.js`: filter buttons, accessible photo viewer, photo titles, graceful unavailable-image fallback.
+- Warm cursor-following lighting, reactive radial hover light, parallax, and zoom-on-hover added throughout the site. Reduced-motion and coarse-pointer preferences are respected.
+- **Important publishing limitation:** The photo *files* have been optimized and packaged in `Film_By_Asif_Drone_Photos_Ready_To_Publish.zip` in this conversation, but the current connected GitHub/Vercel text-only file tools did not permit directly transferring the uploaded image bytes. The live website has the gallery structure and motion changes, but full aerial images still require copying the photo pack's `assets/drone/` folder into this repo and deploying it. Avoid stating that the original photos are live before that step is complete.
+- Original DNG RAW DJI_0031.DNG was not embedded because it is not a browser-native format and is considerably larger.
