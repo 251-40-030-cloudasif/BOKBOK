@@ -16,6 +16,9 @@
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
 const $=id=>document.getElementById(id);
 const W=1000,H=740,GROUND=618,SPRITE_H=260;
+const pixelRatio=Math.min(2.5,Math.max(1,window.devicePixelRatio||1));
+canvas.width=Math.round(W*pixelRatio);canvas.height=Math.round(H*pixelRatio);
+ctx.setTransform(pixelRatio,0,0,pixelRatio,0,0);
 const atlas=new Image();let assetReady=false;
 atlas.onload=()=>assetReady=true;
 atlas.onerror=()=>assetReady=false;
