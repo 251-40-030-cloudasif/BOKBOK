@@ -37,3 +37,16 @@ An **unofficial, independent student-designed frontend concept** for the Departm
 - Faculty titles and notice dates are based on public sources retrieved **December 11, 2026**. Check the original links for changes.
 - Images are displayed by URL from DIU/public sources; copyright remains with their respective owners. Obtain permission for official university use.
 - Published as a static HTML/CSS/JS prototype. It does not include any content-management backend or automatic syncing.
+
+## Version 2 — light departmental design (December 11, 2026)
+
+- Replaced the dark UI with a **sky-blue and off-white** editorial university layout, with calmer cards and more legible typography.
+- Header and footer feature the **MCT department's public Facebook-page profile logo** (Graph public picture endpoint, with text fallback if unavailable). The **DIU official logo** is sourced from `https://daffodilvarsity.edu.bd/logo-primary.png` and linked to the university's homepage. Brand assets remain property of their respective owners; this student prototype is not university-endorsed.
+- Prominent homepage name: **Multimedia & Creative Technology**, retained in English for both language modes.
+- Added a dedicated **Student Achievements & Creative Works** section with two DIU-published achievements with genuine photographs, linked to source stories:
+  - 2023 Samdani Art Award: MCT alumnus Md Fazla Rabbi Fatiq — `https://news.daffodilvarsity.edu.bd/news/daffodil-mct-alumni-md-fazla-rabbi-fatiq-wins-samdani-art-award-2023`
+  - 2019 Channel i election broadcast graphics: MCT student team — `https://news.daffodilvarsity.edu.bd/news/mct-students%E2%80%99-success-make-us-proud`
+- Six specifically credited student projects (film, motion graphics, game development, 3D), sourced from the supervised project records at `https://faculty.daffodilvarsity.edu.bd/profile/mct/jahidmct.html`. The **category icons are decorative** and are deliberately not misidentified as screenshots of the student work.
+- Student achievements appear in the primary navigation. Existing labs, faculty, program, class routine, student portal and notices continue working.
+- University and Facebook pages are external sources; user-provided access to Facebook content/administration was not available, so additional social achievements beyond verified public reports have not been attributed or fabricated.
+- Tested live on Vercel and GitHub Pages; verified logo/photo URLs, Bangla/English toggle, 11 faculty cards, seven labs, two achievements, six student works, search and notice filtering.
