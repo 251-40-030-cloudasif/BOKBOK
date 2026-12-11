@@ -70,3 +70,12 @@ Sound requires user interaction to start due to browser autoplay policies. High 
 - Verified source syntax, artwork SHA-256 checksums, and simulated gameplay/popup/replay interactions.
 
 **Note:** These are stylized, photo-inspired illustrations, not photo-real 3D skeletal models or frame-by-frame motion capture. The new sprite images use compressed AVIF for fast web loading.
+
+## Version 5 — Side-view animation and Game Over composition fixes
+
+- Improved the runner's apparent gait: animated lower-body shear and phase-based foot positioning, with a high-DPI Canvas and increased character contrast/saturation for clearer edges. This is a lightweight two-part sprite animation, **not** a newly rigged 3D skeletal run cycle.
+- Game Over artwork now uses `object-fit: contain` so the full illustration is visible rather than cropped and zoomed.
+- Added an independent, looping mother-and-boy comedy stage over the Game Over backdrop using their existing sprite atlas: the mother waves her sandal, and the boy recoils without showing physical impact.
+- Replaced the old "slap" sound cue with a lighter cartoon "wave" sound. Bengali browser speech synthesis still says "উমা! উমা! বাঁচাও!" if audio and voice support are available.
+- Ensured the correct mother and boy halves of the sprite atlas are used in the new Game Over stage. The mother's movement remains autonomous; input affects only the boy.
+- Verified GitHub Pages and Vercel production both serve this version; tested scene visibility, sprite loading, audio trigger and replay.
