@@ -11,18 +11,18 @@ A family-friendly, original Bangladeshi web endless-runner game made for a Web E
 
 After accidentally breaking a drinking glass, a mischievous kid dashes through a colorful Bangladeshi alley while his mother playfully chases after him holding a sandal. The chase is cartoon comedy—no physical harm is depicted.
 
-The stylized boy in a dark hoodie and mother in a pink traditional outfit are **illustrated characters inspired by family photographs provided for this project**, not photorealistic portraits.
+The boy in a dark hoodie and the mother in pink traditional clothing are **photo-inspired stylized illustrated characters** based on supplied family references, not literal photographic reproductions. The upgraded transparent AVIF atlas is 640 × 320 pixels, with both characters facing to the right.
 
 ## Features
 
-- 2.5D perspective rendered in HTML5 Canvas, with an animated Bangladeshi alley
-- Three-lane running; left/right movement, jump and slide
+- Crisp high-DPI 2D side-scrolling runner in HTML5 Canvas, with layered Bangladeshi alley parallax scenery
+- Right-facing forward chase: boy ahead, mother behind, world and obstacles scrolling left; forward/back positioning, high jump, slide
 - Rickshaw, crate, pothole, bucket and hanging-clothes obstacles; collectible coins
 - Score, distance, lives, pause, replay, game-over and local high score
 - Adaptive difficulty based on survival time, successful dodges and collisions
 - Bengali/English UI (game title **মায়ের জুতা!** stays unchanged)
 - Mobile touch/swipe controls, desktop keyboard and onscreen buttons
-- Original synthesized Bengali-inspired instrumental loop with Web Audio; mute option
+- Original synthesized Bengali-inspired instrumental loop, footsteps and street-sound cues with Web Audio; Bengali speech-synthesis opening shout (depends on browser voices); mute option
 - Opening glass-break scene and comedic chase concept
 - Responsive and fully self-contained: no backend, API key, proprietary game engine, or third-party music needed
 
@@ -30,8 +30,8 @@ The stylized boy in a dark hoodie and mother in a pink traditional outfit are **
 
 | Input | Action |
 | --- | --- |
-| ← / A | Move left |
-| → / D | Move right |
+| ← / A | Move slightly backward |
+| → / D | Move slightly forward |
 | ↑ / W / Space | Jump |
 | ↓ / S | Slide |
 | P / Escape | Pause or resume |
@@ -50,3 +50,11 @@ The game satisfies the interactive browser game portion of Web Engineering Lab P
 Sound requires user interaction to start due to browser autoplay policies. High scores are saved only on the current browser/device. This version uses intentionally simplified vector-drawn cartoon gameplay characters, not rigged 3D avatars.
 
 **GitHub structure:** currently stored in the independent `game-mayer-juta/` folder within the existing BOKBOK repository. Vercel has its own project but does not yet have direct Git integration to that folder.
+
+## Latest quality and physics update
+
+- Replaced the original 160 × 125 pixel sprite atlas with **640 × 320 transparent AVIF artwork**, preserving the appearance of the user-supplied references while improving on-screen sharpness.
+- Rebuilt the core gameplay as a **side-scrolling rightward chase**. The boy and mother both face right, with Mom following behind; scenery and incoming obstacles move left.
+- Jumping uses vertical velocity and gravity with an approximately 230px maximum lift, and obstacle collision checks respond to vertical position, avoiding the old reversed three-lane illusion.
+- Canvas backing pixels scale for high-DPI displays. Browser support for AVIF and Bengali text-to-speech may vary.
+- Decorative side-view street scenery includes shops with Bangla signs, cables, rickshaw traffic, road markings, and parallax buildings.
