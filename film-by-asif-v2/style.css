@@ -53,3 +53,63 @@
 @media(max-width:600px){.drone-grid{grid-template-columns:1fr}.drone-card{height:275px}}
 @media(pointer:coarse){#cursorGlow{display:none!important}}
 @media(prefers-reduced-motion:reduce){#cursorGlow{display:none!important}.drone-card:hover,.drone-card:hover img{transform:none}.hero-photo{transition:none}}
+
+/* Film By Asif / Retro director's cut / published original photos */
+.hero-frame{box-shadow:0 28px 110px #000b,inset 0 0 80px #dfac3920}
+.hero-frame .hero-content h1{text-shadow:0 2px 30px #0005}
+.hero-photo .real-photo{position:absolute;inset:3% 8% 0!important;width:84%!important;height:97%!important;object-fit:cover!important;object-position:50% 26%!important;border-radius:44% 44% 4px 4px;filter:saturate(.87) contrast(1.04) sepia(.08) drop-shadow(0 28px 40px #0009)!important;z-index:2;transition:filter .45s,transform .45s}
+.hero-frame:hover .hero-photo .real-photo{filter:saturate(1.04) contrast(1.06) sepia(.03) drop-shadow(0 28px 40px #0009)!important}
+.hero-photo .portrait-placeholder{transition:opacity .4s;pointer-events:none}
+.loading-photo{opacity:.08!important;filter:blur(10px)!important}
+.loaded-photo{opacity:1!important;filter:inherit}
+.failed-photo{opacity:0}
+.premium-feature .feature-art{overflow:hidden;position:relative;background:linear-gradient(130deg,#4d3921,#17171d)}
+.premium-feature .feature-art img{width:100%;height:100%;object-fit:cover;transition:transform .65s,filter .65s}
+.premium-feature:hover .feature-art img{transform:scale(1.06);filter:saturate(1.08)}
+.picture-category{position:relative;overflow:hidden;isolation:isolate;padding:30px;justify-content:end;min-height:244px;background:#18181e}
+.picture-category .category-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.68;filter:saturate(.88);transition:transform .5s,opacity .5s}
+.picture-category::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent,#0b0c0ef2);pointer-events:none}
+.picture-category:hover .category-preview{transform:scale(1.08);opacity:.88}
+.picture-category h3{position:relative;z-index:1;color:#fff;font-size:clamp(18px,2vw,22px);text-shadow:0 2px 8px #0009}
+.picture-category .arrow{position:relative;z-index:1}
+.portfolio-work{position:relative;isolation:isolate;display:block;width:100%;height:325px;padding:0;border:1px solid #d4b16d57;background:radial-gradient(circle at 38% 32%,#554129,#15171e 70%);text-align:left;color:white;overflow:hidden;border-radius:3px;cursor:zoom-in;transition:transform .3s,border-color .3s,box-shadow .3s}
+.portfolio-work img{width:100%;height:100%;object-fit:cover;transition:transform .65s,filter .65s}
+.portfolio-work:hover img{transform:scale(1.055);filter:saturate(1.12)}
+.portfolio-work:hover{border-color:#f6c57f;box-shadow:0 22px 40px #0008;transform:translateY(-4px)}
+.portfolio-work::after{content:'';position:absolute;inset:25% 0 0;background:linear-gradient(transparent,#070608d5);pointer-events:none}
+.portfolio-work .shot-number{position:absolute;top:18px;left:20px;z-index:1;color:#ffe1a4;text-shadow:0 2px 5px #0008}
+.portfolio-work .work-info{position:absolute;bottom:23px;left:22px;right:18px;z-index:2;display:flex;flex-direction:column;gap:8px}
+.portfolio-work .work-info small{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#ebbf71}
+.portfolio-work .work-info strong{font-size:19px;letter-spacing:-.5px;text-shadow:0 2px 8px #000a}
+.photography-modal[hidden]{display:none!important}
+.photography-modal .modal-inner{max-width:1300px;padding:18px 18px 22px;max-height:96vh;display:flex;flex-direction:column}
+.photography-modal .viewer-photo-holder{display:flex;align-items:center;justify-content:center;min-height:150px;background:#0b0b0d}
+.photography-modal .viewer-photo-holder img{display:block;width:auto;max-width:100%;height:auto;max-height:72vh;object-fit:contain}
+.photo-viewer-details{padding:14px 8px 2px}
+.photo-viewer-details h3{font-size:25px;line-height:1.25;letter-spacing:-.6px;margin:9px 0 4px;color:#f5f2eb}
+.photo-viewer-details p{font-size:13px;line-height:1.65;max-width:900px;color:#b4b2b3}
+body.photo-open{overflow:hidden}
+.film-video-link{display:block;width:100%;height:100%;text-decoration:none;color:inherit;outline-offset:2px}
+.real-film-card .film-thumb{isolation:isolate}
+.real-film-card .film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s,filter .4s}
+.real-film-card:hover .film-thumb img{transform:scale(1.065);filter:saturate(1.1)}
+.real-film-card .film-thumb:after{content:'';position:absolute;inset:0;background:linear-gradient(#0003,#0007);pointer-events:none}
+.cover-play{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;border:1px solid #eac98de0;border-radius:50%;display:grid;place-items:center;padding-left:3px;background:#1119;color:#f8dca4;font-size:25px;box-shadow:0 6px 20px #0008;transition:transform .2s,background .2s}
+.real-film-card:hover .cover-play{transform:translate(-50%,-50%) scale(1.1);background:#e8c16d;color:#111}
+.film-cover-hint{position:absolute;bottom:12px;left:14px;z-index:3;color:#fff3d6;font-size:8px;letter-spacing:.6px;text-shadow:0 2px 8px black}
+.film-watch{display:inline-block;font-size:11px;font-weight:800;color:#f5c87d;margin:14px 0 8px}
+.cover-disclosure{display:block;font-size:10px;color:#99969a;line-height:1.55}
+.real-film-card .film-card-body p{margin-bottom:4px}
+.drone-card img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.drone-card:hover img{transform:scale(1.06)}
+.drone-card .drone-caption{pointer-events:none}
+.photography-modal .close-btn{top:26px;right:26px;background:#131313df;border:1px solid #f0cc88}
+@media(max-width:650px){
+.portfolio-work{height:290px}
+.hero-photo .real-photo{inset:2% 9% 0!important;width:82%!important;height:98%!important}
+.photography-modal .viewer-photo-holder img{max-height:67vh}
+}
+@media(prefers-reduced-motion:reduce){
+.hero-photo .real-photo,.premium-feature .feature-art img,.picture-category img,.portfolio-work img,.portfolio-work,.real-film-card img{transition:none!important}
+.portfolio-work:hover{transform:none}
+}
