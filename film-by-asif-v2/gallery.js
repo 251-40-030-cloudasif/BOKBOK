@@ -32,14 +32,19 @@
   const imgCache = new Map();
   function sourceFor(path) {
     if(!imgCache.has(path)) {
-      imgCache.set(path,fetch(path,{cache:"force-cache"}).then(r=>{
+      imgCache.set(path,fetch(path.replace(/\.b64$/,".webp"),{cache:"force-cache"}).then(r=>{
+        if(!r.ok)throw new Error("Binary file not found ("+r.status+")");
+        return r.blob();
+      }).then(blob=>{
+        return URL.createObjectURL(blob.type?blob:new Blob([blob],{type:"image/webp"}));
+      }).catch(()=>fetch(path,{cache:"force-cache"}).then(r=>{
         if(!r.ok)throw new Error("Image source unavailable: "+path+" ("+r.status+")");
         return r.text();
       }).then(base64=>{
         const clean=base64.trim();
         if(!clean.startsWith("UklGR"))throw new Error("Invalid image data: "+path);
         return "data:image/webp;base64,"+clean;
-      }));
+      })));
     }
     return imgCache.get(path);
   }
