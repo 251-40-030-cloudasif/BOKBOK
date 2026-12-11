@@ -50,3 +50,12 @@ An **unofficial, independent student-designed frontend concept** for the Departm
 - Student achievements appear in the primary navigation. Existing labs, faculty, program, class routine, student portal and notices continue working.
 - University and Facebook pages are external sources; user-provided access to Facebook content/administration was not available, so additional social achievements beyond verified public reports have not been attributed or fabricated.
 - Tested live on Vercel and GitHub Pages; verified logo/photo URLs, Bangla/English toggle, 11 faculty cards, seven labs, two achievements, six student works, search and notice filtering.
+
+## Version 3 — Interactive Major Areas and Student Recognition (December 2026)
+
+- All four Creative Discipline tiles are clickable with fully keyboard-accessible buttons and `aria-expanded` states. Expandable, bilingual information panels describe example learning topics, software tools, portfolio outcomes and career pathways for **Filmmaking & Media, 3D Animation & VFX, Graphics & Motion, Games/AR/VR**. These are illustrative explanations, not DIU-certified curriculum statements.
+- Added three entries in the featured **Asif Ahmad Udoy** student spotlight with clearly separated source attribution:
+  1. **“Stillness”** — listed as the **Stories on Three Wheels Photography Challenge winner** by Claymire. Organizer result: https://sites.google.com/view/claymire1/claymire-exhibiton_2026 . The award-winning photograph itself was not available as a verified reusable image; the card uses a typographic award graphic.
+  2. **“শীতের সকাল চাঁদপুর”** — a separate, credited original photograph published by Asif Ahmad Udoy on Wikimedia Commons, NOT represented as the Stillness award photograph: https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%95%E0%A6%BE%E0%A6%B2_%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg . Attribution and license terms are on the original file page.
+  3. **“HOPE”** — a public post by Asif Ahmad Udoy described a film screening and special recognition alongside other university films. This is labeled **recognition, not a competitive award**, with the referenced public post mirrored in https://bd.linkedin.com/in/karmokar-arnob-337953204 . No event photograph is misattributed.
+- Both Vercel and GitHub Pages serve the updated interface; tested English and Bengali panel content, four independent choices and close action, sourcing links, original Wikimedia image response and JavaScript syntax.
