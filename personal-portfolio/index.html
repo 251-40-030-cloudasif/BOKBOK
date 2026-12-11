@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Ahmad Udoy — Film By Asif | Photography &amp; Videography</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">FILM BY <span>ASIF</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="navMenu" class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">Photography</a>
+        <a href="videography.html">Videography</a>
+        <a href="project-details.html">Case Studies</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: CINEMA LENS 3D MOTION + TRANSPARENT CUTOUT PORTRAIT (BLACK & YELLOW) -->
+  <section id="profile" class="hero">
+    <canvas id="bg3d"></canvas>
+    <div class="cinema-vignette" aria-hidden="true"></div>
+
+    <div class="viewfinder-hud" aria-hidden="true">
+      <div class="vf-top">
+        <span class="rec-pill"><i class="rec-dot"></i> REC &bull; 24 FPS</span>
+        <span class="vf-meta">4K RAW &bull; 35MM f/1.4 &bull; 1/50</span>
+      </div>
+      <div class="vf-corners"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text reveal">
+        <span class="badge">Filmmaker &bull; Documentary Photographer &bull; DIU MCT</span>
+        <h1>Hi, I'm <span class="highlight">Asif Ahmad Udoy</span></h1>
+        <p class="hero-sublead">Visual Storyteller behind <strong>Film By Asif</strong></p>
+        <p id="ownerBio">
+          I capture raw human emotion through street &amp; documentary photography, craft
+          cinematic reels, and blend visual storytelling with interactive 3D web motion.
+        </p>
+        <div class="hero-actions">
+          <a href="#photography" class="btn btn-primary">Explore Photography</a>
+          <a href="#videography" class="btn btn-outline">Watch Videography</a>
+        </div>
+        <div class="three-controls">
+          <button id="toggleShapeBtn" class="chip-btn" type="button">Switch Cinema 3D Mode</button>
+          <button id="toggleSpinBtn" class="chip-btn" type="button">Pause Motion</button>
+        </div>
+      </div>
+
+      <!-- Background-Removed Cutout Portrait -->
+      <div class="portrait-cutout-wrap reveal">
+        <div class="portrait-glow" aria-hidden="true"></div><div class="portrait-fallback" aria-hidden="true"><span class="fallback-initials">AU</span><span class="fallback-label">FILM BY ASIF · VISUAL STORYTELLER</span></div>
+        <img
+          src="images/asif-cutout.png"
+          alt="Asif Ahmad Udoy transparent studio portrait"
+          class="portrait-cutout"
+        />
+        <div class="portrait-caption">
+          <strong>Asif Ahmad Udoy</strong>
+          <span>Director &bull; Photographer &bull; Film By Asif</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="filmstrip-bar" aria-hidden="true">
+      <div class="filmstrip-track">
+        <span>ASIF AHMAD UDOY &bull; FILM BY ASIF &bull; 35MM DOCUMENTARY &bull; CINEMATOGRAPHY &bull; COLOR GRADING &bull; DIU MCT &bull;</span>
+        <span>ASIF AHMAD UDOY &bull; FILM BY ASIF &bull; 35MM DOCUMENTARY &bull; CINEMATOGRAPHY &bull; COLOR GRADING &bull; DIU MCT &bull;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: PHOTOGRAPHY -->
+  <section id="photography" class="section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">01 / STILL FRAMES</span>
+          <h2 class="section-title" style="text-align:left;">Documentary &amp; Street <span>Photography</span></h2>
+        </div>
+        <a href="gallery.html" class="btn btn-outline">View All 11 Photos &rarr;</a>
+      </div>
+      <div class="photo-preview-grid" id="homePhotoGrid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: VIDEOGRAPHY (REAL THUMBNAILS + FACEBOOK LINKS) -->
+  <section id="videography" class="section section-alt">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">02 / MOTION &amp; CINEMA</span>
+          <h2 class="section-title" style="text-align:left;">Videography &amp; <span>Film Reels</span></h2>
+        </div>
+        <a href="videography.html" class="btn btn-primary">Open Full Videography Page &rarr;</a>
+      </div>
+      <p class="section-subtitle" style="text-align:left;margin-bottom:1.8rem;">
+        Click any reel thumbnail or <strong>Watch Video</strong> button to open the video on Facebook.
+      </p>
+      <div class="video-grid" id="homeVideoGrid"></div>
+    </div>
+  </section>
+
+  
+<section id="about" class="section section-alt"><div class="container">
+<div class="story-ribbon"><div><span class="eyebrow">03 / THE PERSON BEHIND THE FRAME</span>
+<h2>Every frame has <span class="highlight">a human story.</span></h2>
+<p>I'm Asif Ahmad Udoy, a visual storyteller and founder of <strong>Film By Asif</strong>. From the streets and rivers of Bangladesh to independent short films and motion-driven digital experiences, I look for moments that deserve to be remembered. My work connects documentary observation, cinematic composition and creative technology.</p>
+<a class="btn btn-outline" href="project-details.html">Explore my process ↗</a></div>
+<div class="story-stats"><div><b>11</b><span>Photography frames catalogued</span></div><div><b>06</b><span>Published video links</span></div><div><b>MCT</b><span>Daffodil International University</span></div><div><b>BD</b><span>Stories from Bangladesh</span></div></div></div></div></section>
+<section class="recognition" id="recognition"><div class="container"><span class="eyebrow">RECOGNITION / VISUAL STORYTELLING</span><h2>Stories worth noticing.</h2><div class="recognition-card"><div><h3>“Stillness” — Stories on Three Wheels</h3><p>Asif Ahmad Udoy is named as winner of the photography challenge in Claymire's published 2026 exhibition listing. The winning photograph is not reproduced here without the original media file.</p></div><a href="https://sites.google.com/view/claymire1/claymire-exhibiton_2026" target="_blank" rel="noopener noreferrer">View source ↗</a></div></div></section>
+
+<!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Creative &amp; Technical <span>Skills</span></h2>
+      <p class="section-subtitle">Visual production craft combined with responsive Three.js web development.</p>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Education &amp; <span>Journey</span></h2>
+      <div class="timeline" id="timelineList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <span class="eyebrow">COLLABORATE</span>
+        <h2 class="section-title" style="text-align:left;">Book a Shoot or <span>Creative Project</span></h2>
+        <p>Available for documentary photography, cinematic reels, color grading, and interactive websites.</p>
+        <div class="contact-item"><strong>Name:</strong> Asif Ahmad Udoy</div>
+        <div class="contact-item"><strong>Brand:</strong> Film By Asif</div>
+        <div class="contact-item"><strong>Department:</strong> MCT, Daffodil International University</div>
+        <div class="contact-item"><strong>Location:</strong> Dhaka, Bangladesh</div>
+      </div>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>Full Name <input type="text" id="cName" placeholder="Your Name" required /></label>
+        <label>Email Address <input type="email" id="cEmail" placeholder="you@example.com" required /></label>
+        <label>Project Brief <textarea id="cMessage" rows="4" placeholder="Tell me about your shoot or project..." required></textarea></label>
+        <button type="submit" class="btn btn-primary">Prepare Email</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Asif Ahmad Udoy (Film By Asif) &bull; Photography, Videography &amp; Web Portfolio</p>
+    </div>
+  </footer>
+
+  <div id="photoModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="closePhotoModal" class="modal-close" aria-label="Close">&times;</button>
+      <img id="modalImg" src="" alt="" class="modal-img" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalSpecs" class="modal-specs"></p>
+      <p id="modalNote"></p>
+    </div>
+  </div>
+
+  <div id="videoModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-video">
+      <button id="closeVideoModal" class="modal-close" aria-label="Close">&times;</button>
+      <h3 id="vModalTitle" style="margin-bottom:0.6rem;"></h3>
+      <div id="vEmbedWrap" class="embed-wrap"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;margin-top:0.9rem;">
+        <small style="color:var(--muted);">If Facebook blocks inline iframe preview, open directly:</small>
+        <a id="vExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Video on Facebook &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
