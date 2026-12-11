@@ -1,33 +1,24 @@
-# Film By Asif — Cinematic Portfolio v2
+# Film By Asif — Cinematic Portfolio (December 2026)
 
-A fresh, film-frame-inspired responsive portfolio for Asif Ahmad Udoy. Built as a new version for review, **without deleting the original personal-portfolio/** in this repository.
+**Live Vercel:** https://film-by-asif-portfolio.vercel.app/
+**GitHub Pages:** https://251-40-030-cloudasif.github.io/BOKBOK/film-by-asif-v2/
 
-Pages: index.html, photography.html, videography.html, drone.html, about.html. Shared style.css and app.js.
+## Published and verified
+- Large branded homepage portrait of Asif Ahmad Udoy, shown in the retro golden-film-frame visual design.
+- **34 original images**, including 17 user-uploaded portraits/street/human/drone images and 17 previously uploaded aerial photographs. Image titles and captions are curated for the portfolio.
+- **7 photo gallery categories**: Documentary, Street, Portrait, Human Stories, Model Photography, Travel & Nature, Drone & Aerial.
+- **19 aerial images** in the standalone Drone Gallery (including two aerial photographs from the latest upload).
+- Photo category filtering, accessible click-to-expand image viewer with Esc/close support, film-frame animations, warm mouse-follow lighting, hover treatments and reduced-motion fallback.
+- **Six original Facebook reel/video links** from the user's previous portfolio are retained and clickable. Each has a **visible editorial photographic poster** made from the user's own uploaded photos. These are explicitly marked as editorial posters, **not original verified video frames**. Raw movie files were not provided and videos play on Facebook via the original links.
+- 8 source files, 34 optimized binary WebP image files in Vercel, and the GitHub Pages fallback assets stored as readable base64 text in `assets/photos/*.b64`.
 
-## Complete
-- Cinematic hero and large prepared portrait area.
-- Animated HUD, viewfinder details, film perforations, grain, floating typography and pointer-responsive parallax.
-- Photography categories: Documentary, Street, Portrait, Human Stories, Culture, Drone & Aerial.
-- Filterable photography gallery structure, awaiting the owner's actual photographs and category mapping.
-- Separate aerial/drone page ready for original images.
-- Six original Facebook video URLs from the prior Film By Asif website.
-- About and collaboration pages, keyboard-friendly nav and reduced-motion fallbacks.
+## Image loader and deploying correctly
+- `gallery.js` first requests `assets/photos/<id>.webp` (binary WebP, for Vercel).
+- If a binary file is unavailable (as on GitHub Pages), it requests `assets/photos/<id>.b64`, validates the base64 WebP data and displays it via an image data URI.
+- The 34 `.b64` assets are part of the GitHub repository. Binary `.webp` images have been separately uploaded to the Vercel deployment. **Do not publish the HTML alone without also publishing assets.**
+- The previous proof of concept had empty photo placeholders; the December 11 release has been verified by requesting every binary asset (34/34 HTTP 200) plus spot-checking GitHub Pages fallback files.
 
-## Awaiting owner assets
-- Homepage portrait: `assets/asif-portrait.png` (transparent portrait preferred, but image container can adapt to JPG).
-- All source photography images and thumbnails; **do not confuse old metadata with submitted photographs**.
-- Drone photographs and exact categorization.
-- Personal social/contact links; the draft currently links to generic Facebook/LinkedIn homepages and explicitly labels them as not personal links.
-
-Media fallbacks are clearly marked until the owner supplies image assets. No arbitrary web photographs are presented as Asif's original work.
-
-Vercel production: https://film-by-asif-portfolio.vercel.app
-GitHub Pages: https://251-40-030-cloudasif.github.io/BOKBOK/film-by-asif-v2/
-
-## Aerial gallery and motion update (11 December 2026)
-
-- 17 user-supplied drone WebP photographs catalogued under `assets/drone/` with thematic grouping: Coastline, Landscape, Human Stories, Rural Life, and Portrait.
-- 17-item interactive gallery implemented in `drone.html` and `app.js`: filter buttons, accessible photo viewer, photo titles, graceful unavailable-image fallback.
-- Warm cursor-following lighting, reactive radial hover light, parallax, and zoom-on-hover added throughout the site. Reduced-motion and coarse-pointer preferences are respected.
-- **Important publishing limitation:** The photo *files* have been optimized and packaged in `Film_By_Asif_Drone_Photos_Ready_To_Publish.zip` in this conversation, but the current connected GitHub/Vercel text-only file tools did not permit directly transferring the uploaded image bytes. The live website has the gallery structure and motion changes, but full aerial images still require copying the photo pack's `assets/drone/` folder into this repo and deploying it. Avoid stating that the original photos are live before that step is complete.
-- Original DNG RAW DJI_0031.DNG was not embedded because it is not a browser-native format and is considerably larger.
+## Vercel / GitHub path
+- GitHub repository: `251-40-030-cloudasif/BOKBOK`, project directory: `film-by-asif-v2/`.
+- Vercel project: `film-by-asif-portfolio`, project ID `prj_VvCd1AyaoSVz2DxAZRQ17wjLPdme`.
+- No private credentials are stored in the site source.
